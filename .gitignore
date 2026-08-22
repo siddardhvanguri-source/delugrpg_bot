@@ -1,0 +1,31 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Ruby
+.ruby-lsp/
+
+# IDE files
+.vscode/
+.idea/
+
+# Browser profiles and cached user data
+phantom_profile/
+phantom_profile_v2/
+deluge_profile/
+**/deluge_profile/
+
+# Logs
+*.log

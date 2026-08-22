@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Deluge Alpha AI v5",
+  "version": "5.0",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.delugerpg.com/map/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
